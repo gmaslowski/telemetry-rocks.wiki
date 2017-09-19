@@ -12,7 +12,7 @@ struct UDPPacket
     float m_x;	// World space position
     float m_y;	// World space position
     float m_z;	// World space position
-    float m_speed;	// Speed of car in MPH
+    float m_speed;	// !!! Speed of car in m/s !!!
     float m_xv;	// Velocity in world space
     float m_yv;	// Velocity in world space
     float m_zv;	// Velocity in world space
