@@ -111,9 +111,9 @@ UDP packet structure (f1 2017 1389 bytes)
 | 1254 | float | m_y_local_velocity; // NEW (v1.8) Velocity in local space |
 | 1258 | float | m_z_local_velocity; // NEW (v1.8) Velocity in local space |
 | 1262 | float[4] | m_susp_acceleration[4]; // NEW (v1.8) RL, RR, FL, FR |
-| 1276 | float | m_ang_acc_x; // NEW (v1.8) angular acceleration x-component |
-| 1280 | float | m_ang_acc_y; // NEW (v1.8) angular acceleration y-component |
-| 1284 | float | m_ang_acc_z; // NEW (v1.8) angular acceleration z-component |
+| 1278 | float | m_ang_acc_x; // NEW (v1.8) angular acceleration x-component |
+| 1282 | float | m_ang_acc_y; // NEW (v1.8) angular acceleration y-component |
+| 1286 | float | m_ang_acc_z; // NEW (v1.8) angular acceleration z-component |
 
 ```
 struct UDPPacket
