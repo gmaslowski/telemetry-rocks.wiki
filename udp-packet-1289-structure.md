@@ -88,22 +88,22 @@ UDP packet structure (f1 2017 1389 bytes)
 | 335 | byte | m_num_cars; // number of cars in data |
 | 336 | byte | m_player_car_index; // index of player's car in the array |
 | 337 | CarUDPData[20] | m_car_data[20]; // data for all cars on track |
-| 337 * <1 - 19> | float[3] | m_worldPosition[3]; // world co-ordinates of vehicle |
-| 349 * <1 - 19> | float | m_lastLapTime; |
-| 353 * <1 - 19> | float | m_currentLapTime; |
-| 357 * <1 - 19> | float | m_bestLapTime; |
-| 361 * <1 - 19> | float | m_sector1Time; |
-| 365 * <1 - 19> | float | m_sector2Time; |
-| 369 * <1 - 19> | float | m_lapDistance; |
-| 373 * <1 - 19> | byte | m_driverId; |
-| 374 * <1 - 19> | byte | m_teamId; |
-| 375 * <1 - 19> | byte | m_carPosition; // UPDATED: track positions of vehicle |
-| 376 * <1 - 19> | byte | m_currentLapNum; |
-| 377 * <1 - 19> | byte | m_tyreCompound; // compound of tyre – 0 = ultra soft, 1 = super soft, 2 = soft, 3 = medium, 4 = hard, 5 = inter, 6 = wet |
-| 378 * <1 - 19> | byte | m_inPits; // 0 = none, 1 = pitting, 2 = in pit area |
-| 379 * <1 - 19> | byte | m_sector; // 0 = sector1, 1 = sector2, 2 = sector3 |
-| 380 * <1 - 19> | byte | m_currentLapInvalid; // current lap invalid - 0 = valid, 1 = invalid |
-| 381 * <1 - 19> | byte | m_penalties; // NEW: accumulated time penalties in seconds to be added |
+| 337 + <1-19>*45 | float[3] | m_worldPosition[3]; // world co-ordinates of vehicle |
+| 349 + <1-19>*45 | float | m_lastLapTime; |
+| 353 + <1-19>*45 | float | m_currentLapTime; |
+| 357 + <1-19>*45 | float | m_bestLapTime; |
+| 361 + <1-19>*45 | float | m_sector1Time; |
+| 365 + <1-19>*45 | float | m_sector2Time; |
+| 369 + <1-19>*45 | float | m_lapDistance; |
+| 373 + <1-19>*45 | byte | m_driverId; |
+| 374 + <1-19>*45 | byte | m_teamId; |
+| 375 + <1-19>*45 | byte | m_carPosition; // UPDATED: track positions of vehicle |
+| 376 + <1-19>*45 | byte | m_currentLapNum; |
+| 377 + <1-19>*45 | byte | m_tyreCompound; // compound of tyre – 0 = ultra soft, 1 = super soft, 2 = soft, 3 = medium, 4 = hard, 5 = inter, 6 = wet |
+| 378 + <1-19>*45 | byte | m_inPits; // 0 = none, 1 = pitting, 2 = in pit area |
+| 379 + <1-19>*45 | byte | m_sector; // 0 = sector1, 1 = sector2, 2 = sector3 |
+| 380 + <1-19>*45 | byte | m_currentLapInvalid; // current lap invalid - 0 = valid, 1 = invalid |
+| 381 + <1-19>*45 | byte | m_penalties; // NEW: accumulated time penalties in seconds to be added |
 | 1238 | float | m_yaw; // NEW (v1.8) |
 | 1242 | float | m_pitch; // NEW (v1.8) |
 | 1246 | float | m_roll; // NEW (v1.8) |
