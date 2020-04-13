@@ -1,6 +1,0 @@
-* [Drivers](./drivers.md)
-* [Teams](./teams.md)
-* [Tracks](./tracks.md)
-* [Tyres](./tyres.md)
-* [UDP Packet Structure - 1237](./udp-packet-1237-structure.md)
-* [UDP Packet Structure - 1289](./udp-packet-1289-structure.md)
